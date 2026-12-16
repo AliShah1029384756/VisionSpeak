@@ -1,5 +1,8 @@
 # VisionSpeak 👁️
 
+> **Browser preview:** [Browser camera preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#vision) — standalone sample-data preview; not connected to the original backend.
+
+
 **Real-Time AI Object Detection with Offline English / Urdu Voice Announcements**
 
 VisionSpeak uses a laptop webcam and a pretrained YOLO11n model to recognize selected everyday objects, draw detection boxes, display object names, and speak short English announcements.
