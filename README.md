@@ -1,6 +1,6 @@
 # VisionSpeak 👁️
 
-> **Browser preview:** [Browser camera preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#vision) — standalone sample-data preview; not connected to the original backend.
+> **Browser preview:** [Browser camera preview](https://alishah1029384756.github.io/AliShah1029384756/demos/visionspeak/) — interactive browser preview with illustrative sample detections; does not run the YOLO11n model or original Windows speech engine.
 
 
 **Real-Time AI Object Detection with Offline English / Urdu Voice Announcements**
